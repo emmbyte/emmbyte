@@ -6,7 +6,7 @@
 - **Deploy and keep sites running:** MonsterASP.NET hosting, free SSL (Let's Encrypt), UptimeRobot monitoring, WinSCP, and a safe release routine (database backup → maintenance mode → upgrade → deploy)
 - **Databases:** Microsoft SQL Server (SSMS), Google Cloud Firestore (MongoDB compatibility), Firebase Realtime Database
 - **Hardware & IoT:** ESP32, RC522 RFID, PC and printer troubleshooting
-- **Live AV tech:** run FreeShow presentations and the sound system at my local church
+- **Live AV tech:** media & sound volunteer at Love Of Christ - Vista Verde (since 2025) — run FreeShow lyric projection, adjust the sound system, and troubleshoot sound, projector and FreeShow issues during services
 - **AI-assisted development:** C# / ASP.NET with Gemini, Claude and ChatGPT — and I make sure I understand what I ship
 
 #### Projects
